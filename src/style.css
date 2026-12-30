@@ -11,3 +11,27 @@ body {
   margin: 0 auto;
   padding: 2rem 1rem;
 }
+
+.field {
+  margin-top: 1rem;
+}
+
+.field label {
+  font-weight: bold;
+}
+
+.field-note {
+  margin-left: 0.5rem;
+  font-size: 0.875rem;
+  color: #555;
+}
+
+.field input {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 320px;
+  margin-top: 0.25rem;
+  padding: 0.5rem;
+  font: inherit;
+}
